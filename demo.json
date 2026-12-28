@@ -1,0 +1,11 @@
+{
+  "budget_kib": 163840,
+  "snapshots": [
+    {"tick": 1, "expected_processes":["daemon@1","worker-a@1","worker-b@1"],
+     "samples":[{"process_id":"daemon@1","pss_kib":40960},{"process_id":"worker-a@1","pss_kib":76800},{"process_id":"worker-b@1","pss_kib":20480}]},
+    {"tick": 2, "expected_processes":["daemon@1","worker-a@1","worker-b@1"],
+     "samples":[{"process_id":"daemon@1","pss_kib":40960},{"process_id":"worker-a@1","pss_kib":20480},{"process_id":"worker-b@1","pss_kib":92160}]},
+    {"tick": 3, "expected_processes":["daemon@1","worker-a@1","worker-b@1"],
+     "samples":[{"process_id":"daemon@1","pss_kib":40960},{"process_id":"worker-a@1","pss_kib":30720}]}
+  ]
+}
